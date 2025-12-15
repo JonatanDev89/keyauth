@@ -1,0 +1,4 @@
+project_id = "drhgfevzkfeipakrxrsi"
+
+[functions.keyauth]
+verify_jwt = false
